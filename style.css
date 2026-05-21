@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+IN+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+    background-color: antiquewhite;
+    font-family: 'Ubuntu', sans-serif;
+}
+*{
+    margin:0;
+    padding:0;
+}
+nav ul{
+    background-color: white;
+    height: 69px;
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    padding: 0 20px;
+}
+.brand img{
+    width: 44px;
+    margin-right: 8px;
+    
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+    margin-right: 40px;
+}
+.nav-item{
+    margin-right: 25px; /* space between Home and About */
+    cursor: pointer;
+}
+.song-list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.song-item{
+    background: rgba(255,255,255,0.15);
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+}
+
+.song-item:hover{
+    background: #1db954;
+}
+
+
+/* PLAYER */
+.bottom{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+.controls button{
+    font-size: 20px;
+    margin: 0 6px;
+    cursor: pointer;
+}
+
+.progress{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#progressBar{
+    width: 200px;
+}
+/* MAIN SECTION WITH BACKGROUND IMAGE */
+.main{
+    flex: 1;
+    padding: 20px;
+
+    background-image: url('bg.jpg'); /* your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    position: relative;
+    min-height: calc(100vh - 139px);
+}
+
+/* DARK OVERLAY LIKE SPOTIFY */
+.main::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 0;
+}
+
+.main *{
+    position: relative;
+    z-index: 1;
+}
+

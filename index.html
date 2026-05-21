@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - My favourite songs is here</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="logo.png" alt="Spotify"><span>Spotify</span></li>
+            <li class="nav-item">Home</li>
+            <li class="nav-item">About</li>
+        </ul>
+    </nav>
+    <!-- MAIN -->
+<div class="main">
+    <h2>my fav songs in the list</h2>
+    <div class="song-list" id="songList"></div>
+</div>
+
+<!-- BOTTOM PLAYER -->
+<div class="bottom">
+    <div class="song-info">
+        <span id="songName">Select a song</span>
+    </div>
+
+    <div class="controls">
+        <button id="prevBtn">⏮</button>
+        <button id="playBtn">▶</button>
+        <button id="nextBtn">⏭</button>
+    </div>
+
+    <div class="progress">
+        <span id="currentTime">0:00</span>
+        <input type="range" id="progressBar" value="0" min="0">
+        <span id="duration">0:00</span>
+    </div>
+</div>
+
+<audio id="audio"></audio>
+<script src="script.js"></script>
+</body> 
+</html>
